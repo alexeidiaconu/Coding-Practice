@@ -21,7 +21,7 @@ public class LinkedListRandomNodeTest {
     public void setLinkedListRandomNode() {
 //        int firstVal = (int)(10 * Math.random());
 //        headNode = new ListNode();
-//        linkedListRandomNode = new LinkedListRandomNode(headNode);
+//        linkedListRandomNode = new LinkedListRandomNode(headNode);`
     }
 
     @ParameterizedTest
