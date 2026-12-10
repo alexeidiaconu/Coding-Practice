@@ -35,6 +35,4 @@ public boolean canBeConstructed(String ransomNote) {
     return true;
 }
 
-
-
 }
