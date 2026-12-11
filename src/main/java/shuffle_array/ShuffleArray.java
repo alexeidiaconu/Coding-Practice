@@ -41,7 +41,24 @@ public class ShuffleArray {
         return this.shuffledArr;
     }
 
-    public void printArr(int [] arrayToPrint) {
+    public void printShuffledArr() {
+
+        int [] arrayToPrint = this.shuffledArr;
+
+        System.out.println("Shuffled Array: ");
+
+        for (int i = 0; i < arrayToPrint.length - 1; i++) {
+            System.out.print(arrayToPrint[i] + ", ");
+        }
+        System.out.println(arrayToPrint[arrayToPrint.length - 1]);
+    }
+
+    public void printOriginalArr() {
+
+
+        System.out.println("Original Array: ");
+
+        int [] arrayToPrint = this.originalArr;
 
         for (int i = 0; i < arrayToPrint.length - 1; i++) {
             System.out.print(arrayToPrint[i] + ", ");
