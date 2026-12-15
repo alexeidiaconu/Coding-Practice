@@ -18,7 +18,7 @@ public class ShuffleArrayTest {
     void randomShuffleArrayTest(int[] arrToTest){
 
         shuffleArray = new ShuffleArray(arrToTest);
-        int [] result = shuffleArray.shuffleArr();
+        int [] result = shuffleArray.shuffledArr();
 
         shuffleArray.printOriginalArr();
         shuffleArray.printShuffledArr();
@@ -38,7 +38,7 @@ public class ShuffleArrayTest {
     void resetArrayTest(int[] arrToTest){
 
         shuffleArray = new ShuffleArray(arrToTest);
-        int [] result = shuffleArray.shuffleArr();
+        int [] result = shuffleArray.shuffledArr();
 
         shuffleArray.printOriginalArr();
         shuffleArray.printShuffledArr();

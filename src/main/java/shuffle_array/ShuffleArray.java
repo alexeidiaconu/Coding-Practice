@@ -26,7 +26,7 @@ public class ShuffleArray {
         this.shuffledArr[randomIndex] = temp;
     }
 
-    public int [] shuffleArr(){
+    public int [] shuffledArr(){
         Random random = new Random();
         this.shuffledArr = Arrays.copyOf(originalArr, originalArr.length);
 
